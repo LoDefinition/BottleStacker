@@ -1,0 +1,44 @@
+# BottleStacker Configuration
+# This plugin allows stacking of all bottles and potions
+
+# Default maximum stack size for all bottles/potions
+default-limit: 64
+
+# Specific limits for individual potion types
+# If a potion type is not listed here, it will use the default-limit
+specific-limits:
+  WATER_BOTTLE: 64
+  SPLASH_HEALING: 32
+  SPLASH_HARMING: 32
+  SPLASH_REGENERATION: 32
+  SPLASH_POISON: 32
+  SPLASH_STRENGTH: 32
+  SPLASH_WEAKNESS: 32
+  SPLASH_SLOWNESS: 32
+  SPLASH_SWIFTNESS: 32
+  SPLASH_FIRE_RESISTANCE: 32
+  SPLASH_WATER_BREATHING: 32
+  SPLASH_INVISIBILITY: 32
+  SPLASH_NIGHT_VISION: 32
+  LINGERING_HEALING: 16
+  LINGERING_HARMING: 16
+  LINGERING_REGENERATION: 16
+  LINGERING_POISON: 16
+  LINGERING_STRENGTH: 16
+  LINGERING_WEAKNESS: 16
+  LINGERING_SLOWNESS: 16
+  LINGERING_SWIFTNESS: 16
+  LINGERING_FIRE_RESISTANCE: 16
+  LINGERING_WATER_BREATHING: 16
+  LINGERING_INVISIBILITY: 16
+  LINGERING_NIGHT_VISION: 16
+
+# Enable debug messages (only for admins)
+debug: false
+
+# Performance settings
+# Maximum number of item groups to process per tick (prevents server hangs)
+max-stack-check-groups: 5
+
+# Maximum number of items to check per stacking operation (prevents server hangs)
+max-items-per-check: 50

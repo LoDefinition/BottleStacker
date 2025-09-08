@@ -1,0 +1,11 @@
+com\bottlestacker\listeners\VersionCompatibleListener.class
+com\bottlestacker\utils\PluginValidator.class
+com\bottlestacker\utils\MessageUtils.class
+com\bottlestacker\BottleStackerPlugin.class
+com\bottlestacker\listeners\InventoryListener$1.class
+com\bottlestacker\commands\BottleStackerCommand.class
+com\bottlestacker\listeners\ItemListener.class
+com\bottlestacker\managers\StackManager.class
+com\bottlestacker\listeners\InventoryListener.class
+com\bottlestacker\config\ConfigManager.class
+com\bottlestacker\utils\AntiDupeUtils.class

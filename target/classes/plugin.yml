@@ -1,0 +1,21 @@
+name: BottleStacker
+version: 1.0.0
+main: com.bottlestacker.BottleStackerPlugin
+api-version: 1.12
+author: HiDefinition
+description: A plugin that allows stacking of all bottles and potions
+
+commands:
+  bottlestacker:
+    description: Main BottleStacker command
+    usage: /bottlestacker <reload>
+    aliases: [bs]
+
+permissions:
+  bottlestacker.*:
+    description: Gives access to all BottleStacker features
+    children:
+      bottlestacker.admin: true
+  bottlestacker.admin:
+    description: Allows reloading config and seeing admin messages
+    default: op
